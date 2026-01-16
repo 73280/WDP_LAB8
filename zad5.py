@@ -1,0 +1,13 @@
+import numpy as np
+macierz = np.random.randint(1,10, size=(5,5))
+max = macierz.max()
+min = macierz.min()
+max_wie = np.max(macierz, axis=1)
+max_kol = np.max(macierz, axis=0)
+sum_wie = np.sum(macierz, axis=1)
+print(macierz)
+print("Największa wartość macierzy:", max)
+print("Najmniejsza wartość macierzy:", min)
+print("Max wartości w wierszach:", max_wie)
+print("Max wartości w kolumnach:", max_kol)
+print("Suma wartości wierszy:", sum_wie)
